@@ -1,4 +1,4 @@
-# Hi, I'm Chaimae 👋
+# Hi, I'm Chaimae Mardi
 
 **Computer engineering student (5th year) at EMSI Casablanca** and fullstack developer.
 I build web applications with **Java Spring Boot** and **React**, and I'm looking for a **final-year internship (PFE) in 2027**.
