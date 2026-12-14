@@ -23,7 +23,7 @@ I build web applications with **Java Spring Boot** and **React**, and I'm lookin
 |---|---|---|
 | [**TicketFlow**](https://github.com/chaimaa13534/Ticket_flow_final_project.git) | Ticket management app built on a microservices architecture (Eureka, Config Server, API Gateway) | Spring Boot, Spring Cloud |
 | [**Task Manager**]| Task management application with a REST API | Spring Boot, Java |
-| [**CollaboraPro AI**] | Collaboration platform with API Gateway and authentication service | Spring Boot, microservices |
+| [**CollaboraPro AI**](https://github.com/chaimaa13534/CollabPro.git) | Collaboration platform with API Gateway and authentication service | Spring Boot, microservices |
 
 ## 💼 Experience
 
