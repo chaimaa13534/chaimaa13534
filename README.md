@@ -42,5 +42,4 @@ Arabic • French • English (B1)
 ## 📫 Get in touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/chaimae-mardi/)
-- 📧 chaimaamardi311@gmail.com
 - 📍 Casablanca, Morocco
